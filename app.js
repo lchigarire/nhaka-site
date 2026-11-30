@@ -4,9 +4,9 @@ var CONFIG = {
   SITE_URL: 'https://nhakascholars.org',
   EMAIL: 'info@nhakascholars.org',
   // Google Sheets "Publish to web" CSV links. Leave '' to use the built-in lists.
-  OPPORTUNITIES_CSV: '',
-  MATERIALS_CSV: '',
-  TRENDING_CSV: '',
+  OPPORTUNITIES_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=2060185145&single=true&output=csv',
+  MATERIALS_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=1114514332&single=true&output=csv',
+  TRENDING_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=746147320&single=true&output=csv',
   // Privacy-friendly visitor counts (GoatCounter). Example: 'nhakascholars' for nhakascholars.goatcounter.com
   GOATCOUNTER_CODE: ''
 };
