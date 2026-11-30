@@ -2,7 +2,7 @@
 var FOUNDERS = [
  {name:"Malvin Manyanganya",cls:"2015",job:"R&D Chemist",field:"Analytical chemistry - research, development and validation in industry",deg:"BSc (Hons) Chemistry · MSc Analytical Chemistry"},
  {name:"Anesu Netty Chipazi",cls:"2016",job:"Pharmacist",field:"Pharmacy and public health - practising with the Ministry of Health and Child Care",deg:"Bachelor's degree in Pharmacy"},
- {name:"Luckson Chigarire",cls:"2018",job:"Actuary",field:"Mathematics, Actuarial Science, Machine Learning Engineering",deg:"BSc Mathematics and BSc Finance (Actuarial Science concentration)"},
+ {name:"Luckson Chigarire",cls:"2018",job:"Actuary",field:"Mathematics, Actuarial Science, Machine Learning Engineering",deg:"BSc Mathematics, BSc Finance, Actuarial Science"},
  {name:"Panashe Machinge",cls:"2019",job:"Civil Engineer",field:"Civil engineering",deg:"BTech Civil Engineering"}
 ];
 
