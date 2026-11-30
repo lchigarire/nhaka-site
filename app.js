@@ -8,7 +8,7 @@ var CONFIG = {
   MATERIALS_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=1114514332&single=true&output=csv',
   TRENDING_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=746147320&single=true&output=csv',
   // Privacy-friendly visitor counts (GoatCounter). Example: 'nhakascholars' for nhakascholars.goatcounter.com
-  GOATCOUNTER_CODE: ''
+  GOATCOUNTER_CODE: 'nhakascholars'
 };
 
 /* ================= Helpers ================= */
@@ -59,6 +59,7 @@ function route(){
   document.querySelectorAll('section.page').forEach(function(s){s.hidden=s.getAttribute('data-page')!==k;});
   document.querySelectorAll('nav.main a').forEach(function(a){if(a.getAttribute('href')==='#'+k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(k==='paper')renderPaper();
+  try{if(window.goatcounter&&window.goatcounter.count&&location.hash)window.goatcounter.count({path:'/'+k,title:k});}catch(e){}
   if(pendingJump){var el=$(pendingJump);
     if(!el&&/^car-/.test(pendingJump)){$('car-q').value='';$('car-subj').value='';$('car-field').value='';renderCareers();el=$(pendingJump);}
     if(!el&&/^opp-/.test(pendingJump)){$('opp-q').value='';$('opp-stage').value='';$('opp-country').value='';$('opp-type').value='';renderOpps();el=$(pendingJump);}
