@@ -1,22 +1,186 @@
-{"asOf":"2026-11-29","source":"companiesmarketcap.com (sample snapshot)","companies":[
-{"name":"Apple","ticker":"AAPL","cap":5.210e12,"country":"USA","sector":"Technology","what":"iPhones, Mac computers and app services."},
-{"name":"Microsoft","ticker":"MSFT","cap":3.660e12,"country":"USA","sector":"Technology","what":"Windows, Office, cloud computing and AI."},
-{"name":"NVIDIA","ticker":"NVDA","cap":3.633e12,"country":"USA","sector":"Semiconductors","what":"The chips that power most AI systems."},
-{"name":"Alphabet (Google)","ticker":"GOOG","cap":3.349e12,"country":"USA","sector":"Technology","what":"Google Search, YouTube, Android and cloud."},
-{"name":"Amazon","ticker":"AMZN","cap":2.747e12,"country":"USA","sector":"Retail & cloud","what":"Online shopping and the world's biggest cloud service."},
-{"name":"TSMC","ticker":"TSM","cap":1.832e12,"country":"Taiwan","sector":"Semiconductors","what":"Manufactures chips designed by Apple, NVIDIA and others."},
-{"name":"SpaceX","ticker":"SPCX","cap":1.814e12,"country":"USA","sector":"Aerospace","what":"Rockets, satellites and Starlink internet."},
-{"name":"Saudi Aramco","ticker":"2222.SR","cap":1.701e12,"country":"Saudi Arabia","sector":"Energy","what":"Oil and gas production."},
-{"name":"Meta Platforms","ticker":"META","cap":1.607e12,"country":"USA","sector":"Technology","what":"Facebook, Instagram and WhatsApp."},
-{"name":"Tesla","ticker":"TSLA","cap":1.581e12,"country":"USA","sector":"Automotive & energy","what":"Electric cars, batteries and solar."},
-{"name":"Broadcom","ticker":"AVGO","cap":1.490e12,"country":"USA","sector":"Semiconductors","what":"Chips for networks, phones and data centres."},
-{"name":"Eli Lilly","ticker":"LLY","cap":1.240e12,"country":"USA","sector":"Healthcare","what":"Medicines, including for diabetes and weight loss."},
-{"name":"Berkshire Hathaway","ticker":"BRK-B","cap":1.233e12,"country":"USA","sector":"Finance","what":"Owns insurance, railway and many other businesses."},
-{"name":"Anthropic","ticker":"ANT","cap":1.228e12,"country":"USA","sector":"Technology","what":"Builds AI systems."},
-{"name":"Walmart","ticker":"WMT","cap":1.056e12,"country":"USA","sector":"Retail","what":"The world's largest chain of shops."},
-{"name":"Samsung","ticker":"005930.KS","cap":8.7466e11,"country":"South Korea","sector":"Technology","what":"Phones, TVs and memory chips."},
-{"name":"JPMorgan Chase","ticker":"JPM","cap":8.5765e11,"country":"USA","sector":"Finance","what":"The largest bank in the United States."},
-{"name":"Visa","ticker":"V","cap":8.0147e11,"country":"USA","sector":"Finance","what":"Runs the network behind card payments."},
-{"name":"Micron Technology","ticker":"MU","cap":7.3424e11,"country":"USA","sector":"Semiconductors","what":"Memory chips."},
-{"name":"AMD","ticker":"AMD","cap":7.0264e11,"country":"USA","sector":"Semiconductors","what":"Computer and AI chips."}
-]}
+{
+ "asOf": "2026-11-30",
+ "source": "Finnhub (updated daily)",
+ "companies": [
+  {
+   "name": "TSMC",
+   "ticker": "TSM",
+   "cap": 55624919238281.0,
+   "country": "Taiwan",
+   "sector": "Semiconductors",
+   "what": "Manufactures chips designed by Apple, NVIDIA and others.",
+   "change": 29.3629
+  },
+  {
+   "name": "Apple",
+   "ticker": "AAPL",
+   "cap": 5210368208670.867,
+   "country": "USA",
+   "sector": "Technology",
+   "what": "iPhones, Mac computers and app services.",
+   "change": 0.0001
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "cap": 3659999823751.766,
+   "country": "USA",
+   "sector": "Technology",
+   "what": "Windows, Office, cloud computing and AI.",
+   "change": -0.0
+  },
+  {
+   "name": "NVIDIA",
+   "ticker": "NVDA",
+   "cap": 3626809074133.208,
+   "country": "USA",
+   "sector": "Semiconductors",
+   "what": "The chips that power most AI systems.",
+   "change": -0.0017
+  },
+  {
+   "name": "Alphabet (Google)",
+   "ticker": "GOOG",
+   "cap": 3380358240000.0,
+   "country": "USA",
+   "sector": "Technology",
+   "what": "Google Search, YouTube, Android and cloud.",
+   "change": 0.0094
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "cap": 2747834468794.903,
+   "country": "USA",
+   "sector": "Retail & cloud",
+   "what": "Online shopping and the world's biggest cloud service.",
+   "change": 0.0003
+  },
+  {
+   "name": "SpaceX",
+   "ticker": "SPCX",
+   "cap": 1814294308606.8203,
+   "country": "USA",
+   "sector": "Aerospace",
+   "what": "Rockets, satellites and Starlink internet.",
+   "change": 0.0002
+  },
+  {
+   "name": "Saudi Aramco",
+   "ticker": "2222.SR",
+   "cap": 1701000000000.0,
+   "country": "Saudi Arabia",
+   "sector": "Energy",
+   "what": "Oil and gas production.",
+   "change": null
+  },
+  {
+   "name": "Meta Platforms",
+   "ticker": "META",
+   "cap": 1607773411920.012,
+   "country": "USA",
+   "sector": "Technology",
+   "what": "Facebook, Instagram and WhatsApp.",
+   "change": 0.0005
+  },
+  {
+   "name": "Tesla",
+   "ticker": "TSLA",
+   "cap": 1501178406279.1863,
+   "country": "USA",
+   "sector": "Automotive & energy",
+   "what": "Electric cars, batteries and solar.",
+   "change": -0.0505
+  },
+  {
+   "name": "Broadcom",
+   "ticker": "AVGO",
+   "cap": 1490995485003.5022,
+   "country": "USA",
+   "sector": "Semiconductors",
+   "what": "Chips for networks, phones and data centres.",
+   "change": 0.0007
+  },
+  {
+   "name": "Eli Lilly",
+   "ticker": "LLY",
+   "cap": 1309874488737.0513,
+   "country": "USA",
+   "sector": "Healthcare",
+   "what": "Medicines, including for diabetes and weight loss.",
+   "change": 0.0564
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "ticker": "BRK-B",
+   "cap": 1235074750534.3977,
+   "country": "USA",
+   "sector": "Finance",
+   "what": "Owns insurance, railway and many other businesses.",
+   "change": 0.0017
+  },
+  {
+   "name": "Anthropic",
+   "ticker": "ANT",
+   "cap": 1228127106626.3237,
+   "country": "USA",
+   "sector": "Technology",
+   "what": "Builds AI systems.",
+   "change": 0.0001
+  },
+  {
+   "name": "Walmart",
+   "ticker": "WMT",
+   "cap": 979897000000.0,
+   "country": "USA",
+   "sector": "Retail",
+   "what": "The world's largest chain of shops.",
+   "change": -0.0721
+  },
+  {
+   "name": "Samsung",
+   "ticker": "005930.KS",
+   "cap": 874660000000.0,
+   "country": "South Korea",
+   "sector": "Technology",
+   "what": "Phones, TVs and memory chips.",
+   "change": null
+  },
+  {
+   "name": "JPMorgan Chase",
+   "ticker": "JPM",
+   "cap": 857655656154.782,
+   "country": "USA",
+   "sector": "Finance",
+   "what": "The largest bank in the United States.",
+   "change": 0.0
+  },
+  {
+   "name": "Micron Technology",
+   "ticker": "MU",
+   "cap": 828700462317.067,
+   "country": "USA",
+   "sector": "Semiconductors",
+   "what": "Memory chips.",
+   "change": 0.1287
+  },
+  {
+   "name": "Visa",
+   "ticker": "V",
+   "cap": 768738890000.0,
+   "country": "USA",
+   "sector": "Finance",
+   "what": "Runs the network behind card payments.",
+   "change": -0.0408
+  },
+  {
+   "name": "AMD",
+   "ticker": "AMD",
+   "cap": 696282651873.5754,
+   "country": "USA",
+   "sector": "Semiconductors",
+   "what": "Computer and AI chips.",
+   "change": -0.009
+  }
+ ]
+}
