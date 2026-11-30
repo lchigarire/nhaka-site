@@ -1,0 +1,23 @@
+name: Update biggest companies
+on:
+  schedule:
+    - cron: "17 22 * * 1-5"   # weekday evenings, after US markets close
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/update_companies.py
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+      - name: Commit if changed
+        run: |
+          git config user.name "nhaka-bot"
+          git config user.email "info@nhakascholars.org"
+          git add data/companies.json
+          git diff --cached --quiet || (git commit -m "Update companies data" && git push)
