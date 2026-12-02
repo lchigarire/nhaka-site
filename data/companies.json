@@ -1,69 +1,69 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "source": "Finnhub (updated daily)",
  "companies": [
   {
    "name": "TSMC",
    "ticker": "TSM",
-   "cap": 56532551953125.0,
+   "cap": 59125788281250.0,
    "country": "Taiwan",
    "sector": "Semiconductors",
    "what": "Manufactures chips designed by Apple, NVIDIA and others.",
-   "change": 0.0163
+   "change": 0.0459
   },
   {
    "name": "Apple",
    "ticker": "AAPL",
-   "cap": 5144392423385.184,
+   "cap": 5098906607692.672,
    "country": "USA",
    "sector": "Technology",
    "what": "iPhones, Mac computers and app services.",
-   "change": -0.0127
+   "change": -0.0088
   },
   {
    "name": "NVIDIA",
    "ticker": "NVDA",
-   "cap": 3676455134197.1675,
+   "cap": 3625121957632.388,
    "country": "USA",
    "sector": "Semiconductors",
    "what": "The chips that power most AI systems.",
-   "change": 0.0137
+   "change": -0.014
   },
   {
    "name": "Alphabet (Google)",
    "ticker": "GOOG",
-   "cap": 3628697040000.0005,
+   "cap": 3589602120000.0,
    "country": "USA",
    "sector": "Technology",
    "what": "Google Search, YouTube, Android and cloud.",
-   "change": 0.0735
+   "change": -0.0108
   },
   {
    "name": "Microsoft",
    "ticker": "MSFT",
-   "cap": 3618041925275.337,
+   "cap": 3498740005583.2935,
    "country": "USA",
    "sector": "Technology",
    "what": "Windows, Office, cloud computing and AI.",
-   "change": -0.0115
+   "change": -0.033
   },
   {
    "name": "Amazon",
    "ticker": "AMZN",
-   "cap": 2797791193526.441,
+   "cap": 2844882581022.9614,
    "country": "USA",
    "sector": "Retail & cloud",
    "what": "Online shopping and the world's biggest cloud service.",
-   "change": 0.0182
+   "change": 0.0168
   },
   {
    "name": "SpaceX",
    "ticker": "SPCX",
-   "cap": 1873100227486.644,
+   "cap": 1862235428028.4824,
    "country": "USA",
    "sector": "Aerospace",
    "what": "Rockets, satellites and Starlink internet.",
-   "change": 0.0324
+   "change": -0.0058
   },
   {
    "name": "Saudi Aramco",
@@ -77,56 +77,56 @@
   {
    "name": "Tesla",
    "ticker": "TSLA",
-   "cap": 1635374590773.6672,
+   "cap": 1673447917962.9775,
    "country": "USA",
    "sector": "Automotive & energy",
    "what": "Electric cars, batteries and solar.",
-   "change": 0.0894
+   "change": 0.0233
   },
   {
    "name": "Meta Platforms",
    "ticker": "META",
-   "cap": 1619302077028.154,
+   "cap": 1635278453108.2642,
    "country": "USA",
    "sector": "Technology",
    "what": "Facebook, Instagram and WhatsApp.",
-   "change": 0.0072
+   "change": 0.0099
   },
   {
    "name": "Broadcom",
    "ticker": "AVGO",
-   "cap": 1548088152845.0369,
+   "cap": 1607233376375.365,
    "country": "USA",
    "sector": "Semiconductors",
    "what": "Chips for networks, phones and data centres.",
-   "change": 0.0383
+   "change": 0.0382
   },
   {
    "name": "Anthropic",
    "ticker": "ANT",
-   "cap": 1422879028587.8086,
+   "cap": 1470664845651.8418,
    "country": "USA",
    "sector": "Technology",
    "what": "Builds AI systems.",
-   "change": 0.1586
+   "change": 0.0336
   },
   {
    "name": "Eli Lilly",
    "ticker": "LLY",
-   "cap": 1311699566191.9277,
+   "cap": 1333769382420.679,
    "country": "USA",
    "sector": "Healthcare",
    "what": "Medicines, including for diabetes and weight loss.",
-   "change": 0.0014
+   "change": 0.0168
   },
   {
    "name": "Berkshire Hathaway",
    "ticker": "BRK-B",
-   "cap": 1217709583080.4062,
+   "cap": 1219496664772.7693,
    "country": "USA",
    "sector": "Finance",
    "what": "Owns insurance, railway and many other businesses.",
-   "change": -0.0141
+   "change": 0.0015
   },
   {
    "name": "Walmart",
@@ -140,11 +140,11 @@
   {
    "name": "Micron Technology",
    "ticker": "MU",
-   "cap": 884433931536.3295,
+   "cap": 930258081164.316,
    "country": "USA",
    "sector": "Semiconductors",
    "what": "Memory chips.",
-   "change": 0.0673
+   "change": 0.0518
   },
   {
    "name": "Samsung",
@@ -158,11 +158,11 @@
   {
    "name": "JPMorgan Chase",
    "ticker": "JPM",
-   "cap": 855929513699.2286,
+   "cap": 869419993916.1056,
    "country": "USA",
    "sector": "Finance",
    "what": "The largest bank in the United States.",
-   "change": -0.002
+   "change": 0.0158
   },
   {
    "name": "Visa",
@@ -176,11 +176,11 @@
   {
    "name": "AMD",
    "ticker": "AMD",
-   "cap": 701596550877.0432,
+   "cap": 751127192392.8756,
    "country": "USA",
    "sector": "Semiconductors",
    "what": "Computer and AI chips.",
-   "change": 0.0076
+   "change": 0.0706
   }
  ]
 }
