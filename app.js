@@ -11,7 +11,7 @@ var CONFIG = {
   GOATCOUNTER_CODE: 'nhakascholars',
   // Daily company data, published by the GitHub Action to a public Gist (no deploy needed).
   // Paste the Gist's raw link ending in /raw/companies.json. Leave '' to use data/companies.json.
-  COMPANIES_URL: ''
+  COMPANIES_URL: 'https://gist.githubusercontent.com/lchigarire/91f8a29e605458a5ac0974e110161313/raw/companies.json'
 };
 
 /* ================= Helpers ================= */
