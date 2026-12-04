@@ -1,16 +1,7 @@
 {
  "asOf": "2026-12-03",
- "source": "Finnhub (updated daily)",
+ "source": "Finnhub (updated each weekday)",
  "companies": [
-  {
-   "name": "TSMC",
-   "ticker": "TSM",
-   "cap": 59903759179688.0,
-   "country": "Taiwan",
-   "sector": "Semiconductors",
-   "what": "Manufactures chips designed by Apple, NVIDIA and others.",
-   "change": 0.0132
-  },
   {
    "name": "Apple",
    "ticker": "AAPL",
@@ -55,6 +46,15 @@
    "sector": "Retail & cloud",
    "what": "Online shopping and the world's biggest cloud service.",
    "change": -0.0094
+  },
+  {
+   "name": "TSMC",
+   "ticker": "TSM",
+   "cap": 2000000000000.0,
+   "country": "Taiwan",
+   "sector": "Semiconductors",
+   "what": "Manufactures chips designed by Apple, NVIDIA and others.",
+   "change": null
   },
   {
    "name": "SpaceX",

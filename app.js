@@ -8,7 +8,10 @@ var CONFIG = {
   MATERIALS_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=1114514332&single=true&output=csv',
   TRENDING_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRs8cEcNm4wj9TW0e-r54wyo5QYx3CwI4h0SX-JxABj29GBTlMBkg_AXoKGp4QYd6nWAFHeEsi2MvuI/pub?gid=746147320&single=true&output=csv',
   // Privacy-friendly visitor counts (GoatCounter). Example: 'nhakascholars' for nhakascholars.goatcounter.com
-  GOATCOUNTER_CODE: 'nhakascholars'
+  GOATCOUNTER_CODE: 'nhakascholars',
+  // Daily company data, published by the GitHub Action to a public Gist (no deploy needed).
+  // Paste the Gist's raw link ending in /raw/companies.json. Leave '' to use data/companies.json.
+  COMPANIES_URL: ''
 };
 
 /* ================= Helpers ================= */
@@ -203,7 +206,9 @@ function renderAcademy(){
     return '<details class="acc" id="ac-'+s.id+'"><summary><span><b style="font-weight:400">'+esc(s.t.toUpperCase())+'</b><small>'+esc(s.d)+'</small></span></summary><div class="body"><ul class="links">'+s.items.map(function(it){var l=safeUrl(it[2]);
       return '<li>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(it[0])+' ↗</a>':'<b style="font-weight:600">'+esc(it[0])+'</b>')+(it[3]?'<span class="tag">'+esc(it[3].toUpperCase())+'</span>':'')+'<br><span class="small dim">'+esc(it[1])+'</span></li>';}).join('')+'</ul></div></details>';}).join('');
   $('africans').innerHTML=AFRICANS.map(function(a){return '<article class="card"><h3>'+esc(a[0])+'</h3><p class="xs dim" style="margin-top:.1rem">'+esc(a[1])+'</p><p class="small">'+esc(a[2])+'</p></article>';}).join('');
-  fetch('data/companies.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(renderCompanies).catch(function(){renderCompanies(null);});
+  function getJSON(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json();});}
+  (CONFIG.COMPANIES_URL?getJSON(CONFIG.COMPANIES_URL).catch(function(){return getJSON('data/companies.json');}):getJSON('data/companies.json'))
+    .then(renderCompanies).catch(function(){renderCompanies(null);});
 }
 
 /* ================= Careers ================= */
